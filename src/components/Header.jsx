@@ -7,7 +7,7 @@ export default function Header() {
         Sitthan Chariyawattanarut
       </h1>
       <p className="text-zinc-400 font-medium text-xs sm:text-sm md:text-base">
-        Software Developer & Digital Creator — Bangkok, Thailand
+        Full-Stack Developer — Bangkok, Thailand
       </p>
       
       <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-1 text-xs md:text-sm text-zinc-400 pt-1">

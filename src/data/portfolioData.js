@@ -42,7 +42,7 @@ export const experiences = [
   },
   // 1. แสดงผลหน้าหลัก (Default) และ Long
   {
-    company: "Independent Faceless YouTube Channel",
+    company: "YouTube Operations Manager",
     role: "Content Creator & Channel Manager",
     period: "Mar 2023 – May 2024",
     description: "Managed full video production pipelines, scriptwriting, audio/video editing, and coordinated remote freelance talent to scale channel growth.",
