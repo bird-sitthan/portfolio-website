@@ -12,7 +12,7 @@ export default function About({ isLong, setIsLong }) {
 
       {/* ย่อหน้าที่ 1: แสดงเสมอ */}
       <p className="leading-relaxed text-zinc-300 text-sm md:text-base">
-        I am an aspiring <strong className="text-white font-medium">Full-Stack Developer</strong> with a strong foundation in digital marketing, content strategy, and cross-cultural communication. Having recently completed <strong className="text-white font-medium">Generation Thailand’s Junior Software Developer Bootcamp</strong>, I focus on building modern web applications using JavaScript, React, Node.js, Express, and MongoDB.
+        I am a <strong className="text-white font-medium">Full-Stack Developer</strong> with a strong foundation in digital marketing, content strategy, and cross-cultural communication. Having recently completed <strong className="text-white font-medium">Generation Thailand’s Junior Software Developer Bootcamp</strong>, I focus on building modern web applications using JavaScript, React, Node.js, Express, and MongoDB.
       </p>
 
       {/* ย่อหน้าที่ 2: แสดงเสมอ */}

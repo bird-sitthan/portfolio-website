@@ -97,7 +97,7 @@ export const education = [
   },
   {
     title: "Mae Fah Luang University",
-    detail: "B.A. in Aviation Business Management",
+    detail: "B.A. in Aviation Business Management (International Program in English)",
     period: "2013 – 2018",
     isLongOnly: false
   },
