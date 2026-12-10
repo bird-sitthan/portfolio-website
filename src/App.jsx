@@ -35,7 +35,7 @@ export default function App() {
     const about = main.querySelector('#about');
     const startY = about ? about.getBoundingClientRect().top - mainTop : 0;
     const distance = Math.max(1, height - startY);
-    const duration = Math.min(2400, Math.max(1200, distance * 0.8));
+    const duration = Math.min(3200, Math.max(1600, distance * 1.07));
     const animations = [];
 
     animations.push(
