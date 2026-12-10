@@ -19,7 +19,7 @@ export default function Header() {
           github.com/bird-sitthan
         </a>
         <span className="text-zinc-600">•</span>
-        <span className="whitespace-nowrap">(+66) 089-153-2725</span>
+        <span className="whitespace-nowrap">(+66) 094-362-9037</span>
       </div>
     </header>
   );

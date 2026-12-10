@@ -1,19 +1,17 @@
 export const skills = [
   "HTML5 / CSS3", "Tailwind CSS", "JavaScript (ES6+)", 
-  "React.js", "Node.js", "Express.js", "MongoDB", "Git / GitHub", "PostgreSQL", "REST APIs"
+  "React.js", "Zustand", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "Git / GitHub", "Postman", "Vitest", "REST APIs"
 ];
 
 export const projects = [
   {
-    title: "OCCASION — Mix & Match Fashion E-Commerce Platform",
-    period: "2026 – Present",
-    role: "Backend Developer & Frontend Contributor",
-    description: "Developing a MERN-stack web application featuring a Lookbook outfit recommendation system. Designed Cart/Checkout UI with HTML & Tailwind CSS, currently migrating to reusable React components and building Express/MongoDB backend APIs.",
+    title: "OCCASION — Unisex Fashion E-Commerce & Lookbook Platform",
+    period: "Sep – Oct 2026",
+    role: "Full-Stack Developer, Cart, Checkout & Payments · Team Project (5 developers), Generation Thailand JSD13",
+    description: "Built the shopping cart and multi-step checkout in React 19 with Zustand and Tailwind CSS/daisyUI, and developed order and payment REST APIs with Node.js, Express.js, and MongoDB/Mongoose (order creation, cancellation, order history, and stock reservation). Replaced Stripe with a demo PromptPay QR and card payment flow, added form validation for all 77 Thai provinces, and wrote automated tests with Vitest and React Testing Library. Delivered 9 merged pull requests (80+ commits) using feature branches and code review.",
     isLongOnly: false,
-    sprints: [
-      { name: "Sprint 1", url: "https://github.com/pathsharasakon-ws/group-project-3" },
-      { name: "Sprint 2", url: "https://github.com/Bell914/jsd13-group3-HydraRanger-sprint2" }
-    ]
+    github: "https://github.com/Bell914/jsd13-group3-HydraRanger",
+    demo: "https://jsd13-group3-hydra-ranger.vercel.app/"
   },
   {
     title: "Find Your Hat — Interactive CLI Maze Game",
@@ -88,7 +86,7 @@ export const education = [
   {
     title: "Generation Thailand",
     detail: "Junior Software Developer Bootcamp",
-    period: "2026 – Present",
+    period: "2026",
     isLongOnly: false
   },
   {

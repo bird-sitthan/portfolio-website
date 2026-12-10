@@ -14,6 +14,7 @@ export default function WorkHistory({ experiences, isLong }) {
         {displayedExperiences.map((item, idx) => (
           <div 
             key={idx} 
+            data-long-only={item.isLongOnly ? '' : undefined}
             className={`space-y-1 transition-all ${
               item.isLongOnly 
                 ? 'pl-3 border-l-2 border-emerald-500/70 py-1' 
