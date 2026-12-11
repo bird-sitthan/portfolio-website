@@ -18,7 +18,7 @@ export const projects = [
     period: "2026",
     role: "Developer",
     description: "An interactive JavaScript terminal game where players navigate through a grid field to find their lost hat while avoiding holes and staying within boundaries. Built using object-oriented principles, Node.js readline-sync for user input handling, and dynamic grid rendering.",
-    github: "https://github.com/bird-sitthan/jsd13-week09-react-assessment",
+    github: "https://github.com/bird-sitthan/jsd13-week08-js-module-assessment",
     isLongOnly: true
   },
   {
@@ -26,7 +26,7 @@ export const projects = [
     period: "2026",
     role: "Frontend Developer",
     description: "A responsive browser-based clicker game created with Vanilla JavaScript, HTML5, and CSS3. Features dynamic DOM manipulation for real-time score tracking, upgrade mechanics, and event-driven UI interactions.",
-    github: "https://github.com/bird-sitthan/jsd13-week07-dom",
+    github: "https://github.com/bird-sitthan/jsd13-week07-dom/tree/main/clicker-game",
     isLongOnly: true
   }
 ];
