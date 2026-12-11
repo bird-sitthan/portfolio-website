@@ -17,7 +17,7 @@ export const projects = [
     title: "Find Your Hat — Interactive CLI Maze Game",
     period: "2026",
     role: "Developer",
-    description: "An interactive JavaScript terminal game where players navigate through a grid field to find their lost hat while avoiding holes and staying within boundaries. Built using object-oriented principles, Node.js readline-sync for user input handling, and dynamic grid rendering.",
+    description: "An interactive JavaScript terminal game where players navigate through a grid field to find their lost hat while avoiding holes and staying within boundaries. Built using object-oriented principles, Node.js prompt-sync for user input handling, and dynamic grid rendering.",
     github: "https://github.com/bird-sitthan/jsd13-week08-js-module-assessment",
     isLongOnly: true
   },
